@@ -7,7 +7,7 @@ Each skill is a folder with a `SKILL.md` file (plus optional reference files)
 following the open [Agent Skills](https://agentskills.io) format, so it can be
 used by any coding agent that supports skills.
 
-**Note**: skills for developers contributing to the libraries live in the different repository.
+**Note**: skills for developers contributing to the libraries live in the official repositories of each library.
 
 ## Skills
 
